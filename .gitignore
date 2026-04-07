@@ -35,3 +35,27 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### 민감 정보 / 로컬 환경 설정 ###
+# 로컬 전용 설정 파일 (API 키, DB 비밀번호 등 실제 값 보관)
+application-local.yaml
+application-local.properties
+application-local.yml
+# 환경 변수 파일
+.env
+.env.local
+.env.*.local
+# 인증서 및 키 파일
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+### 로그 파일 ###
+logs/
+*.log
+
+### 임시 파일 ###
+*.tmp
+*.temp

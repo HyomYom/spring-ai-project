@@ -43,6 +43,7 @@ public class ChatMessage {
   @JoinColumn(name = "conversation_id", nullable = false)
   ChatConversation conversation;
 
+  @Setter
   @Enumerated(EnumType.STRING)
   @Column(nullable = false)
   ChatMessageType role; // USER, ASSISTANT, SYSTEM
